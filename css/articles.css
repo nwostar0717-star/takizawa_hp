@@ -11,3 +11,19 @@
 .article-cta { margin: 32px 0; }
 .article-main .notice-card h2 { margin: 12px 0; }
 .article-main .notice-card .btn { margin-top: 16px; }
+/* タグ */
+.tag-filter { margin: 0 0 32px; }
+.tag-filter-title { margin: 0 0 10px; font-weight: 700; color: var(--navy); }
+.tag-filter-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.tag-filter-btn { display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border: 1px solid var(--border); border-radius: 999px; background: #fff; color: var(--navy); font-size: 0.9rem; font-weight: 700; text-decoration: none; line-height: 1.6; }
+.tag-filter-btn span { color: var(--muted); font-weight: 400; font-size: 0.8rem; }
+.tag-filter-btn:hover { border-color: var(--orange); }
+.tag-filter-btn.is-active { background: var(--navy); border-color: var(--navy); color: #fff; }
+.tag-filter-btn.is-active span { color: #fff; }
+.tag-filter-status { margin: 10px 0 0; color: var(--muted); font-size: 0.9rem; min-height: 1.5em; }
+.card-tags, .article-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; padding: 0; list-style: none; }
+.card-tags li, .article-tags li { font-size: 0.8rem; color: var(--orange-dark); }
+.article-tags { margin: -20px 0 32px; }
+.article-tags a { display: inline-block; padding: 2px 10px; border: 1px solid var(--border); border-radius: 999px; color: var(--orange-dark); text-decoration: none; }
+.article-tags a:hover { border-color: var(--orange); }
+.notice-card[hidden] { display: none; }
