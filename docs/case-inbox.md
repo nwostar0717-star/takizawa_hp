@@ -24,3 +24,4 @@
 - 2026-11-20 台所水栓交換（既存のキッチン水栓実績とは別の現場／担当：仕入れから交換まで本人／交換理由：使いにくい・不具合／写真5枚すべて交換後・掲載許可：取得済み） → 公開済み：2026-11-20 https://nwostar0717-star.github.io/takizawa_hp/articles/2026-11-20-kitchen-faucet-replacement/
 - 2026-11-24 台所オーバーフローパイプ交換（担当：仕入れから交換まで本人／交換理由：水漏れ／写真3枚（交換前・交換後・シンク側の表面）・掲載許可：取得済み） → 公開済み：2026-11-24 https://nwostar0717-star.github.io/takizawa_hp/articles/2026-11-24-kitchen-overflow-pipe-replacement/
 - 2026-12-01 洗面台の排水栓交換（賃貸物件／LIXIL ARN-605S/VP1H／担当：部品の仕入れから交換まで本人／きっかけ：高圧洗浄の業者から排水栓の水漏れの連絡／写真4枚掲載（交換前2・交換後2）・掲載許可：取得済み） → 公開済み：2026-12-01 https://nwostar0717-star.github.io/takizawa_hp/articles/2026-12-01-washbasin-drain-plug-replacement/
+- 2026-12-11 温水洗浄便座（ウォシュレット）交換（旧National→新Panasonic／担当：仕入れから交換まで本人／交換理由：洗浄の水が温まらない不具合／写真5枚掲載（交換前3・交換後2）・掲載許可：取得済み） → 公開済み：2026-12-11 https://nwostar0717-star.github.io/takizawa_hp/articles/2026-12-11-washlet-replacement/
